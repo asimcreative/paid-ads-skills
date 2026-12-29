@@ -1,0 +1,22 @@
+{
+  "name": "paid-ads-skills",
+  "version": "1.0.0",
+  "description": "Running search and social ad campaigns with clear structure, honest tracking, sane budgets and a weekly routine. 19 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/paid-ads-skills/",
+  "repository": "https://github.com/asimcreative/paid-ads-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "paid-ads",
+    "ppc",
+    "google-ads"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "paid-ads-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agent skills for search and social ad campaigns, budgets and tracking",
+  "type": "module",
+  "license": "MIT",
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs && node scripts/build.mjs --check"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

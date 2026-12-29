@@ -1,0 +1,16 @@
+{
+  "name": "paid-ads-skills",
+  "description": "Running search and social ad campaigns with clear structure, honest tracking, sane budgets and a weekly routine. 19 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "paid-ads-skills",
+      "source": "./",
+      "description": "Running search and social ad campaigns with clear structure, honest tracking, sane budgets and a weekly routine. 19 skills.",
+      "category": "productivity"
+    }
+  ]
+}
