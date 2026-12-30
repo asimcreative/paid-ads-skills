@@ -4,7 +4,7 @@ description: Builds a weekly or monthly paid ads report for an owner or client t
 license: MIT
 ---
 
-# Ads Performance Report
+# Monthly PPC and Paid Ads Report
 
 A report exists to support a decision: keep spending, spend more, spend less, or change something. Most ad reports fail because they are a pile of platform metrics with no answer at the top. This skill writes a report that a busy owner can read in two minutes, that a marketer can check in detail, and that is honest about what the numbers can and cannot show.
 
@@ -86,7 +86,7 @@ Do not add up platform-claimed conversions as if they were sales. If the gap bet
 ## Writing rules
 
 - Lead with the answer. If the result is bad, say so in the first line, with the cause and the fix.
-- Every claim in "what happened" points to a number. "CPC rose 18% after a competitor entered the auction (auction insights)" beats "competition increased".
+- Every claim in "what happened" points to a number. A line such as "CPC rose 18% after a competitor entered the auction (auction insights)", with the real figure from the account, beats "competition increased".
 - Round numbers to what matters. Cost per lead of 47.13 is fine in a table; in prose, "about 47".
 - Do not credit ads with results caused by something else (a press mention, a price cut). Do not hide bad results in averages.
 - Charts: one line chart of spend and results over time is usually enough. Label axes and the target line.

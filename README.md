@@ -1,6 +1,6 @@
-# Paid Ads Skills: 19 agent skills for running search and social ad campaigns with clear structure, honest tracking, sane budgets and a weekly routine
+# Paid Ads Skills: 19 agent skills for running PPC and paid social ads, from Google Ads keywords and ad copy to Meta ads targeting, conversion tracking, budgets and weekly optimisation
 
-**Paid Ads Skills is a free, open-source collection of 19 agent skills for planning, running and fixing search and social ad campaigns: account structure, keywords and negatives, ad copy and creative, audiences, budgets, conversion tracking and weekly optimisation. Each skill is a SKILL.md file that teaches an agent the order of work, the traps and the checks for one paid ads task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.**
+**Paid Ads Skills is a free, open-source collection of 19 agent skills for PPC and paid social: planning, running and fixing Google Ads, Microsoft Ads, Meta (Facebook and Instagram) and other ad campaigns. They cover account audits, keyword research and negative keywords, ad copy and creative, audience targeting, bidding strategy, budgets and break-even ROAS, conversion tracking, shopping feeds, retargeting and weekly optimisation. Each skill is a SKILL.md file in the open Agent Skills format, so it works in Claude Code, Codex, Cursor and other agents.**
 
 [![CI](https://github.com/asimcreative/paid-ads-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/paid-ads-skills/actions/workflows/ci.yml) [![Skills: 19](https://img.shields.io/badge/skills-19-0c6b4e.svg)](#all-19-skills) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -59,12 +59,12 @@ To install by hand, copy a folder from `skills/` into your agent's skills folder
 
 | Your problem | Skill |
 | --- | --- |
-| I spend money on ads every month and do not know where it goes. | [ad-account-audit](skills/ad-account-audit/SKILL.md) |
+| I spend money on Google Ads every month and do not know where it goes. | [ad-account-audit](skills/ad-account-audit/SKILL.md) |
 | How much can I afford to pay for a sale or a lead? | [ad-budget-planner](skills/ad-budget-planner/SKILL.md) |
 | My ads show for searches that have nothing to do with my business. | [negative-keyword-mining](skills/negative-keyword-mining/SKILL.md) |
 | The ad platform says I got 300 sales but my shop shows 180. | [conversion-tracking-setup](skills/conversion-tracking-setup/SKILL.md) |
+| My ads get clicks but nobody buys or fills in the form. | [landing-page-message-match](skills/landing-page-message-match/SKILL.md) |
 | My cost per lead doubled this week and I do not know why. | [performance-drop-diagnosis](skills/performance-drop-diagnosis/SKILL.md) |
-| I am about to switch on a new campaign. What could go wrong? | [campaign-launch-checklist](skills/campaign-launch-checklist/SKILL.md) |
 
 ## Who it is for
 
@@ -92,7 +92,7 @@ You can also name a skill yourself: "Use the ad-account-audit skill."
 
 ## FAQ
 
-### How much should I spend on ads?
+### How much should I spend on Google Ads or Facebook ads?
 
 Start from what a customer is worth, not from a round number. Work out your break-even cost per sale from order value and gross margin, then set a budget that can buy enough conversions for the platform to learn, with a fixed test amount and a stop rule you can afford to lose.
 
@@ -100,21 +100,21 @@ Start from what a customer is worth, not from a round number. Work out your brea
 
 It depends on your margin. Break-even ROAS is one divided by your gross margin, so a business with a 40% margin breaks even at a ROAS of 2.5 on the first order, and needs more than that to make a profit.
 
-### Why do ad platform conversions not match my sales?
+### Why do Google Ads and Meta conversions not match my sales?
 
 Each platform counts the conversions it believes it caused, with its own attribution window, so several platforms often claim the same sale. Consent choices and blocked tracking can also hide some conversions. Judge profit with total ad spend against sales from your own backend.
 
-### What are negative keywords?
+### What are negative keywords in Google Ads?
 
-Negative keywords stop your search ads from showing for searches that contain certain words, such as jobs, free or a service you do not offer. You find them in the search terms report and add them at the account, campaign or ad group level after checking they do not block keywords you want.
+Negative keywords stop your search ads from showing for searches that contain certain words, such as jobs or a service you do not offer. You find them in the search terms report and add them at the account, campaign or ad group level after checking they do not block keywords you want.
 
-### How long should I run an ad test?
+### Should I use broad match keywords?
+
+Broad match can work when conversion tracking is reliable, bidding is automated toward conversions and someone reads the search terms report every week. Without those, start your core keywords on exact and phrase match.
+
+### How long should I run an ad A/B test?
 
 Decide before launch: at least one full week, and until each version has the number of conversions you set in advance. Stopping as soon as one version looks ahead produces many false winners.
-
-### Can these skills run my ad account for me?
-
-They guide an agent through planning, checking and reporting. Any change that spends money, launches ads, uploads customer data or submits an appeal waits for your approval.
 
 ### What are agent skills?
 

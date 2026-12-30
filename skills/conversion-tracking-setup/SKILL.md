@@ -1,10 +1,10 @@
 ---
 name: conversion-tracking-setup
-description: Plans, installs and tests ad conversion tracking, defining primary and secondary actions, values, browser tags and server-side events with deduplication, offline import of qualified leads, consent handling and a reconciliation against real orders. Use when someone asks "set up conversion tracking", "my pixel is not firing", "conversions API setup", "track form leads in Google Ads", "conversions do not match my sales", or is launching ads on a new site.
+description: Plans, installs and tests ad conversion tracking, defining primary and secondary actions, values, browser tags and server-side events with deduplication, offline import of qualified leads, consent handling and a reconciliation against real orders. Use when someone asks "set up conversion tracking", "Google Ads conversion tracking not working", "Meta pixel and CAPI", "my pixel is not firing", "conversions API setup", "track form leads in Google Ads", "conversions do not match my sales", or is launching ads on a new site.
 license: MIT
 ---
 
-# Conversion Tracking Setup
+# Conversion Tracking Setup for Ads
 
 Automated bidding spends money chasing whatever you tell it is a conversion. If the signal is wrong, the platform gets very good at buying the wrong thing. This skill sets up tracking that counts the actions that matter, once each, with a value where possible, and then proves the numbers against the business's own records.
 
@@ -37,13 +37,13 @@ The agent may write the tag configuration or the snippet, but editing a live sit
 
 Browser tags miss conversions when scripts are blocked, cookies are cleared or pages close early. Most large ad platforms offer a server-to-server option (often called a conversions API) or enhanced matching with hashed first-party data.
 
-- Send the same event from the server with the same event name and a shared event ID, so the platform can deduplicate against the browser event. Without a shared ID, every sale may count twice.
+- Send the same event from the server with the same event name and a shared event ID, so the platform can deduplicate against the browser event. Without a shared ID, every sale may count twice. Some platforms deduplicate on the order or transaction ID instead of an event ID; read the platform's deduplication rules and send whichever key it uses.
 - Hashed email or phone improves matching. Send them only when the privacy notice and consent cover it, and follow the platform's hashing format. Tell the user to confirm the legal side with whoever handles privacy for them.
 - Check the platform's event quality or diagnostics panel after setup.
 
 ## Import offline conversions
 
-For leads that close later, capture the click identifier the platform adds to the landing page URL (each platform has its own parameter name), store it with the lead in the CRM, and upload or sync the outcome when the lead qualifies or buys. Check the platform's upload window, since old clicks may be rejected. Test with a handful of real leads before relying on it.
+For leads that close later, capture the click identifier the platform adds to the landing page URL (each platform has its own parameter name), store it with the lead in the CRM, and upload or sync the outcome when the lead qualifies or buys. Check the platform's upload window, since old clicks may be rejected. Test with a handful of real leads before relying on it. Uploading lead outcomes sends customer data to the ad platform, so the agent prepares the file or the sync settings and the user approves before the first upload.
 
 ## Consent and privacy
 

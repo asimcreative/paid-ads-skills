@@ -1,10 +1,10 @@
 ---
 name: audience-targeting-plan
-description: Plans who a social or display campaign reaches, from broad and interest audiences to lookalikes and customer lists, with exclusions, locations, overlap checks and the privacy rules for uploaded data. Use when someone asks "who should I target with my ads", "best targeting for Facebook ads", "should I use lookalike audiences", "broad vs interest targeting", "upload my customer list", or the audience is too small, too wide or overlapping.
+description: Plans who a social or display campaign reaches, from broad and interest audiences to lookalikes and customer lists, with exclusions, locations, overlap checks and the privacy rules for uploaded data. Use when someone asks "who should I target with my ads", "Meta ads targeting", "Advantage+ audience or interests", "best targeting for Facebook ads", "should I use lookalike audiences", "broad vs interest targeting", "upload my customer list", or the audience is too small, too wide or overlapping.
 license: MIT
 ---
 
-# Audience Targeting Plan
+# Audience Targeting Plan for Social Ads
 
 Targeting used to mean stacking interests until the audience looked like the ideal customer. Modern ad platforms find buyers mostly from conversion data and the creative, and narrow targeting often raises costs without improving who buys. Targeting still matters, but the job has changed: set the hard limits (where, who must be excluded, who is legally off limits), give the system good signals, and keep audiences from competing with each other.
 

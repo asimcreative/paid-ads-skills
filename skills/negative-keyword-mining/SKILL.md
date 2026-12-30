@@ -1,10 +1,10 @@
 ---
 name: negative-keyword-mining
-description: Reviews a search terms report to find searches that waste money, groups them by repeated words, chooses the right level and match type for each negative, and checks that no negative blocks a keyword the user wants. Use when someone asks "which negative keywords should I add", "clean up my search terms", "my ads show for irrelevant searches", "search term report review", or sees spend on searches with no sales.
+description: Reviews a search terms report to find searches that waste money, groups them by repeated words, chooses the right level and match type for each negative, and checks that no negative blocks a keyword the user wants. Use when someone asks "which negative keywords should I add", "negative keyword list for Google Ads", "clean up my search terms", "my ads show for irrelevant searches", "search term report review", or sees spend on searches with no sales.
 license: MIT
 ---
 
-# Negative Keyword Mining
+# Negative Keyword Mining from the Search Terms Report
 
 The search terms report shows what people actually typed before clicking. It is the most direct evidence of wasted spend in a search account. This skill turns that report into a short, safe list of negatives. Safe matters: one careless negative can switch off a campaign's best traffic, and the damage is silent because blocked searches simply stop appearing.
 
@@ -50,13 +50,13 @@ const wasted = [...totals].filter(([, t]) => t.conv === 0).sort((a, b) => b[1].c
 for (const [gram, t] of wasted.slice(0, 40)) console.log(`${gram}\t${t.cost.toFixed(2)}\t${t.terms} terms`);
 ```
 
-The script is simple on purpose: it assumes no commas inside search terms. If the export has quoted fields, clean it first or use a proper CSV reader. Treat its output as a shortlist to read, never as a list to upload.
+Save it as a file ending in .mjs and run it with Node, passing the CSV path. Words or pairs that appear in any converting search are left out on purpose, so "free" will not show if "free quote" converted. The script is simple on purpose: it assumes no commas inside search terms and plain numbers in the cost column (no currency symbols or thousands separators). If the export has quoted fields, clean it first or use a proper CSV reader. Treat its output as a shortlist to read, never as a list to upload.
 
 ## Choose the level
 
 | Level | Use it for | Example |
 | --- | --- | --- |
-| Shared account list | Words that are wrong for the whole business | jobs, salary, free, course, DIY |
+| Shared account list | Words that are wrong for the whole business | jobs, salary, course, DIY (and "free" only if no wanted search such as "free quote" contains it) |
 | Campaign | Words wrong for this campaign but right elsewhere | "installation" in the repairs campaign |
 | Ad group | Steering a search to the better ad group | add "tankless" as a negative in the general water heater group so it goes to the tankless group |
 

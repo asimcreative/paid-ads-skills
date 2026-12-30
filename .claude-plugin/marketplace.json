@@ -1,6 +1,6 @@
 {
   "name": "paid-ads-skills",
-  "description": "Running search and social ad campaigns with clear structure, honest tracking, sane budgets and a weekly routine. 19 skills.",
+  "description": "Running PPC and paid social ads, from Google Ads keywords and ad copy to Meta ads targeting, conversion tracking, budgets and weekly optimisation. 19 skills.",
   "owner": {
     "name": "Muhammad Asim Saleem",
     "url": "https://www.asimsaleem.dev"
@@ -9,7 +9,7 @@
     {
       "name": "paid-ads-skills",
       "source": "./",
-      "description": "Running search and social ad campaigns with clear structure, honest tracking, sane budgets and a weekly routine. 19 skills.",
+      "description": "Running PPC and paid social ads, from Google Ads keywords and ad copy to Meta ads targeting, conversion tracking, budgets and weekly optimisation. 19 skills.",
       "category": "productivity"
     }
   ]

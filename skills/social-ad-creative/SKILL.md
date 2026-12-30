@@ -4,7 +4,7 @@ description: Plans and briefs ads for social feeds and short video placements, c
 license: MIT
 ---
 
-# Social Ad Creative
+# Social Media Ad Creative and Video Scripts
 
 On social platforms nobody is searching for you. The ad interrupts someone looking at friends, news or videos. It has to earn a moment of attention in the first second, then make the offer clear enough that the right people act and the wrong people scroll past. With broad targeting now common, the creative itself also does much of the targeting: the picture and the first words decide who stops.
 
@@ -35,7 +35,7 @@ Make three to five angles. For each angle, one or two variations. That is enough
 
 ## The first second
 
-- Most people watch with sound off. Put the hook on screen as text and burn in captions for any speech.
+- Many people scroll with the sound off, so design for silence. Put the hook on screen as text and burn in captions for any speech.
 - Start on the most interesting frame. No logo intro, no slow fade.
 - Show a face, a hand using the product, or a clear result. Abstract graphics rarely stop anyone.
 - Keep one idea per ad. A video that tries to say five things says none.

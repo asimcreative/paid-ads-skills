@@ -1,10 +1,10 @@
 ---
 name: search-keyword-research
-description: Builds a keyword list for search ads from the customer's own words, sorts terms by buying intent, picks match types, estimates cost from planner ranges and starts the negative list at the same time. Use when someone asks "what keywords should I bid on", "keyword research for Google Ads", "which match type should I use", "how much will these keywords cost", or is planning a new search campaign or service.
+description: Builds a keyword list for search ads from the customer's own words, sorts terms by buying intent, picks match types, estimates cost from planner ranges and starts the negative list at the same time. Use when someone asks "what keywords should I bid on", "PPC keyword research", "keyword research for Google Ads", "which match type should I use", "how much will these keywords cost", or is planning a new search campaign or service.
 license: MIT
 ---
 
-# Search Keyword Research
+# Keyword Research for Search Ads
 
 Keyword research for ads is not the same as keyword research for content. A content plan wants traffic. An ad plan pays for every click, so it wants searches where the person is ready to do what the business sells, in the place it sells it, at a price that can pay back. This skill finds those searches and sets aside the rest.
 
@@ -56,7 +56,7 @@ expected cost per lead     = cost per click / conversion rate
 
 Example: budget 1,500, cost per click 3.00 to 6.00, conversion rate 5%
 clicks       = 250 to 500
-conversions  = 12 to 25
+conversions  = about 12 to 25
 cost per lead = 60 to 120
 ```
 

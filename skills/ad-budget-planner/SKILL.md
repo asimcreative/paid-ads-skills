@@ -1,10 +1,10 @@
 ---
 name: ad-budget-planner
-description: Works out an ad budget from the business's margins, using break-even cost per sale, break-even ROAS, lead-to-customer rates and a test budget big enough to learn from, then splits it into daily campaign budgets with pacing checks. Use when someone asks "how much should I spend on ads", "what is a good ROAS for me", "break-even CPA", "monthly ad budget", "is my cost per lead too high", or is setting or defending an ad budget.
+description: Works out an ad budget from the business's margins, using break-even cost per sale, break-even ROAS, lead-to-customer rates and a test budget big enough to learn from, then splits it into daily campaign budgets with pacing checks. Use when someone asks "how much should I spend on ads", "how much should I spend on Google Ads", "how to calculate break-even ROAS", "what is a good ROAS for me", "break-even CPA", "monthly ad budget", "is my cost per lead too high", or is setting or defending an ad budget.
 license: MIT
 ---
 
-# Ad Budget Planner
+# Ad Budget Planner with Break-Even CPA and ROAS
 
 "How much should I spend on ads" has no answer until you know what a customer is worth. This skill starts from the business's numbers, finds the most it can pay for a sale or a lead without losing money, and builds a budget around that. Ad spend is real money that may not come back. The agent plans and calculates; the user decides the amount and sets it in the platform.
 
@@ -31,6 +31,8 @@ gross profit per order   = 32
 break-even cost per sale = 32
 break-even ROAS          = 80 / 32 = 2.5
 ```
+
+Use the same revenue definition on both sides. If the platform's conversion value includes tax and shipping but the margin was worked out on the net product price, the reported ROAS looks better than the real one. Ask what the value field contains before comparing.
 
 At a ROAS of 2.5 this shop makes nothing from the first order. Below 2.5 it loses money on each ad-driven sale. A target must sit below break-even cost per sale (above break-even ROAS) by enough to leave profit. The size of that gap is the owner's choice.
 

@@ -1,10 +1,10 @@
 ---
 name: bidding-strategy-choice
-description: Chooses a bid strategy for search and social campaigns, from manual bids and maximise clicks to target cost per action, target ROAS, cost caps and bid caps, based on conversion volume, tracking quality and value data, and plans safe target changes. Use when someone asks "which bidding strategy should I use", "manual CPC or smart bidding", "what target CPA should I set", "target ROAS too high", "cost cap vs bid cap", or a campaign stopped spending after a bid change.
+description: Chooses a bid strategy for search and social campaigns, from manual bids and maximise clicks to target cost per action, target ROAS, cost caps and bid caps, based on conversion volume, tracking quality and value data, and plans safe target changes. Use when someone asks "which bidding strategy should I use", "Google Ads bidding strategy", "maximize conversions vs target CPA", "manual CPC or smart bidding", "what target CPA should I set", "target ROAS too high", "cost cap vs bid cap", or a campaign stopped spending after a bid change.
 license: MIT
 ---
 
-# Bidding Strategy Choice
+# Choosing a Bidding Strategy (Target CPA, Target ROAS, Manual CPC)
 
 A bid strategy tells the platform what to buy and what it may pay. Automated strategies set a bid for each auction using signals no human can see, which is a real advantage when the conversion data is good and plentiful. When the data is thin or wrong, the same automation can spend fast in the wrong direction. The choice depends less on preference than on three facts about the campaign.
 
@@ -26,7 +26,7 @@ Names differ by platform. The ideas are common.
 | Target cost per action | Conversions near a set average cost | Steady conversion volume and a known target from the budget plan |
 | Maximise conversion value | Most value within budget | Values tracked, budget is the limit |
 | Target ROAS | Value near a set return on spend | Steady volume of conversions with real values |
-| Lowest cost (social) | Most results for the budget | Default starting point on many social platforms |
+| Lowest cost or highest volume (social) | Most results for the budget | Default starting point on many social platforms |
 | Cost cap (social) | Keeps average cost per result near a cap | A firm cost limit, accepting less delivery |
 | Bid cap (social) | Limits the bid in each auction | Advanced control; often limits spend sharply |
 

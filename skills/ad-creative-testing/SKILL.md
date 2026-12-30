@@ -4,7 +4,7 @@ description: Designs and reads tests of ad copy and creative on search and socia
 license: MIT
 ---
 
-# Ad Creative Testing
+# A/B Testing Ad Creative and Ad Copy
 
 Ad platforms make it easy to run many ads and hard to learn anything from them. Delivery systems quickly favour one ad, so the "loser" gets too few impressions to judge. Click-through rate can rise while sales fall. And with small numbers, chance makes one ad look better most of the time. This skill sets up tests that give answers the user can rely on, and says honestly when the answer is "we cannot tell yet".
 
@@ -67,7 +67,7 @@ function compare(convA, trialsA, convB, trialsB) {
 console.log(compare(60, 2000, 82, 2000));
 ```
 
-That example gives z of about 1.9. A common convention treats an absolute z above about 1.96 as significant at the 5% level for a two-sided test. Here it is close but not past it, so the honest verdict is "B looks better, not yet proven". If cost per click differs between versions, compare cost per conversion as well, since a version can convert better and still cost more per sale.
+That example gives z of about 1.9. A common convention treats an absolute z above about 1.96 as significant at the 5% level for a two-sided test. Here it is close but not past it, so the honest verdict is "B looks better, not yet proven". Do not lower the bar after seeing the data, and do not stop early because it is close: run to the stop rule written before launch. With more than two versions, each extra comparison adds a chance of a false winner, so ask for a stricter bar or test fewer versions. If cost per click differs between versions, compare cost per conversion as well, since a version can convert better and still cost more per sale.
 
 For anything beyond a rough check, use a proper statistics tool or the platform's own experiment report, and see a statistics reference for the method's limits.
 
@@ -76,6 +76,7 @@ For anything beyond a rough check, use a proper statistics tool or the platform'
 - **Peeking.** Looking every day and stopping at the first good-looking moment.
 - **Many versions, one budget.** Ten ads splitting a small budget means none reaches a useful sample.
 - **Changing things mid-test.** Editing an ad resets or muddles its history on many platforms.
+- **Judging on z alone.** A significant gap in conversion rate can still lose on cost per sale if one version pays more per click. The verdict uses the decision metric.
 - **Novelty.** A new creative can do well for a week simply because it is new to the audience. Recheck a winner after a few more weeks.
 - **Winner that does not travel.** A result in one audience or placement may not hold in another.
 

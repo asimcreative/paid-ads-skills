@@ -4,7 +4,7 @@ description: Runs the pre-launch check for a new search or social ad campaign, c
 license: MIT
 ---
 
-# Campaign Launch Checklist
+# Ad Campaign Launch Checklist and UTM Setup
 
 Most expensive launch mistakes are small: a location set to the whole country instead of one city, a daily budget typed with an extra zero, a tracking link that drops the click ID, an ad pointing to a staging page. They are cheap to catch before launch and expensive after. This skill walks a campaign through a fixed check and ends with a clear go or no-go for the user.
 

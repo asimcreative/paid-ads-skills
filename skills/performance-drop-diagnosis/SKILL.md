@@ -4,7 +4,7 @@ description: Diagnoses a sudden drop in ad results or jump in cost by first chec
 license: MIT
 ---
 
-# Performance Drop Diagnosis
+# Diagnose a Sudden Drop in Ad Performance
 
 When results fall, the urge is to change things fast. That is usually the wrong move: changes made in a panic add new variables, reset learning, and hide the cause. This skill diagnoses first. Most drops have one main cause, and a methodical split of the numbers finds it within an hour.
 

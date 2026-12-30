@@ -4,7 +4,7 @@ description: Designs the structure of a search ads account, deciding how to spli
 license: MIT
 ---
 
-# Search Campaign Structure
+# Search Campaign Structure and Ad Groups
 
 Structure decides what you can control. Budgets, locations, languages, bid strategies and schedules are set at campaign level. Keywords, ads and landing pages meet at ad group level. A good structure puts things that need different budgets or targets in different campaigns, and puts searches that want the same answer in the same ad group. Nothing more. Every extra split thins out the data that automated bidding learns from.
 

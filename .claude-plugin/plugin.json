@@ -1,7 +1,7 @@
 {
   "name": "paid-ads-skills",
   "version": "1.0.0",
-  "description": "Running search and social ad campaigns with clear structure, honest tracking, sane budgets and a weekly routine. 19 skills.",
+  "description": "Running PPC and paid social ads, from Google Ads keywords and ad copy to Meta ads targeting, conversion tracking, budgets and weekly optimisation. 19 skills.",
   "author": {
     "name": "Muhammad Asim Saleem",
     "url": "https://www.asimsaleem.dev"
@@ -15,8 +15,8 @@
     "claude-code",
     "codex",
     "skills",
-    "paid-ads",
     "ppc",
-    "google-ads"
+    "google-ads",
+    "paid-ads"
   ]
 }

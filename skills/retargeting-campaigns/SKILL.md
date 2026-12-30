@@ -4,7 +4,7 @@ description: Sets up retargeting (remarketing) for site visitors, cart abandoner
 license: MIT
 ---
 
-# Retargeting Campaigns
+# Retargeting and Remarketing Campaigns
 
 Retargeting shows ads to people who already met the business. It usually reports the best numbers in the account. Some of that is real: a reminder brings back a buyer who got distracted. Some is not: the platform takes credit for people who were coming back anyway. This skill builds retargeting that respects the viewer, and then measures how much of it actually adds sales.
 
@@ -56,7 +56,7 @@ extra purchases = (rate with ads - rate without ads) x people in the exposed gro
 true cost per extra purchase = retargeting spend / extra purchases
 ```
 
-Hypothetical: 10,000 people in each half. Exposed half buys at 4.0%, holdout at 3.2%. Extra purchases = 0.8% of 10,000 = 80. If retargeting spend was 2,000, the true cost per extra purchase is 25, even if the platform reports 400 purchases at 5 each. That 25 is the number to compare with the break-even cost per sale.
+Hypothetical: 10,000 people in each half. Exposed half buys at 4.0%, holdout at 3.2%. Extra purchases = 0.8% of 10,000 = 80. If retargeting spend was 2,000, the true cost per extra purchase is 25, even if the platform reports 400 purchases at 5 each. That 25 is the number to compare with the break-even cost per sale. A rough two-proportion check (400 of 10,000 against 320 of 10,000) gives z of about 3, so a gap that size is unlikely to be chance alone; with 1,000 people per half and the same rates (40 against 32) z is under 1, and the honest verdict is "unclear". In a manual holdout not everyone in the exposed half sees an ad, so the measured lift is the effect of being eligible for ads, which is the number the budget decision needs.
 
 ## Launch and review
 

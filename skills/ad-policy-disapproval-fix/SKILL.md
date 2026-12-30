@@ -1,10 +1,10 @@
 ---
 name: ad-policy-disapproval-fix
-description: Works through a disapproved ad, limited ad, rejected product or restricted account by reading the exact policy reason, finding the cause in the ad, page or feed, fixing it honestly and preparing a review request or appeal for the user to submit. Use when someone says "my ad was disapproved", "ad rejected for policy", "destination not working", "misrepresentation", "personal attributes policy", "account suspended", or an ad stays under review or limited.
+description: Works through a disapproved ad, limited ad, rejected product or restricted account by reading the exact policy reason, finding the cause in the ad, page or feed, fixing it honestly and preparing a review request or appeal for the user to submit. Use when someone says "my ad was disapproved", "Google Ads disapproved ad", "Facebook ad rejected", "ad rejected for policy", "destination not working", "misrepresentation", "personal attributes policy", "account suspended", or an ad stays under review or limited.
 license: MIT
 ---
 
-# Ad Policy Disapproval Fix
+# Fix Disapproved Ads and Policy Violations
 
 A disapproval is a message from the platform's review system, part automated and part human. Most are fixable once the actual cause is found. The common failure is guessing: rewording the ad five times while the real problem is a broken page, a missing certification or a claim on the site. This skill finds the cause first, fixes it in the open, and never tries to sneak past review.
 
