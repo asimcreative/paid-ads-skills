@@ -4,7 +4,7 @@ description: Runs a weekly optimisation routine for live search and social campa
 license: MIT
 ---
 
-# Weekly Ads Optimisation
+# Weekly PPC Optimisation Checklist
 
 Most ad accounts are hurt more by too many changes than by too few. A weekly routine fixes that: the same checks in the same order, a short list of changes with reasons, and a log so next week's review can see what each change did. This skill gives that routine. It assumes tracking is set up and campaigns have been live for at least a couple of weeks.
 
@@ -40,7 +40,7 @@ The order matters. Each step can make the next one pointless.
 ## When to leave things alone
 
 - The campaign is in a learning period after a strategy, budget or targeting change. Read how the platform describes its learning phase and do not stack changes on top.
-- The numbers moved but the sample is small. A rough test: if the change in conversions this week is within what you would expect from normal week-to-week swing, it is not a signal. When in doubt, look at 28 days.
+- The numbers moved but the sample is small. A rough test: if the change in conversions this week is within what you would expect from normal week-to-week swing, it is not a signal. For counts, a rough noise band is about two times the square root of the usual weekly number: a campaign that usually gets 25 conversions a week can swing by about 10 either way by chance alone. When in doubt, look at 28 days.
 - A known event explains it: a holiday, a site outage, a stock problem, a competitor's sale.
 - You cannot say what you expect the change to do. If the reason is "try something", it belongs in a planned test, not the weekly routine.
 

@@ -1,10 +1,10 @@
 ---
 name: ad-account-audit
-description: Audits an existing search or social ad account to find wasted spend, broken tracking, risky settings and structure problems, then ranks the fixes by money at stake. Use when someone says "audit my Google Ads account", "my ads are not working", "where is my ad budget going", "review my Meta ads", "take over an ad account", or inherits an account from an agency or a former employee.
+description: Audits an existing search or social ad account to find wasted spend, broken tracking, risky settings and structure problems, then ranks the fixes by money at stake. Use when someone says "audit my Google Ads account", "PPC audit checklist", "why is my ad spend wasted", "my ads are not working", "where is my ad budget going", "review my Meta ads", "take over an ad account", or inherits an account from an agency or a former employee.
 license: MIT
 ---
 
-# Ad Account Audit
+# PPC Ad Account Audit to Find Wasted Spend
 
 An audit answers one question for the owner: where is money going that does not come back, and what should change first. This skill works through an account in the order that protects the user from false conclusions. Tracking comes first, because every later finding depends on conversion numbers being real. The agent reads and reports. It changes nothing in the account during the audit.
 
@@ -46,7 +46,7 @@ These are quiet defaults or old choices that cost money without anyone noticing.
 
 | Check | What to look for |
 | --- | --- |
-| Location targeting | Set to people "in or interested in" a place when the business only serves people who are there. |
+| Location targeting | Set to people in a place or interested in it (the option name differs by platform) when the business only serves people who are there. |
 | Networks | Search campaigns that also serve on display or partner sites without a reason, and nobody has looked at their results separately. |
 | Automatically applied recommendations | Turned on, so the platform may add keywords, change bids or swap ads without review. Read the change history to see what it did. |
 | Broad match | Broad keywords running on manual bids, with no conversion data to guide them. |

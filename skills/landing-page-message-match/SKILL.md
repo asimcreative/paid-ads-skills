@@ -4,14 +4,14 @@ description: Reviews the landing page behind an ad for message match, offer cons
 license: MIT
 ---
 
-# Landing Page Message Match
+# Landing Page Review for Ads and Message Match
 
 A click is a question: "Is this the thing I wanted?" The landing page has a few seconds to say yes. When ads get clicks and no conversions, the page is often where the money leaks. This skill checks the page as the person who clicked would see it, starting from the exact ad and search that brought them.
 
 ## Set up the review
 
 - Get the ad (headline, description or creative, offer) and, for search, the top search terms that lead to this page. Review the page against those words, not in general.
-- Open the page on a phone, on a normal mobile connection if possible. Most paid social traffic and much search traffic is mobile. A desktop review misses the problems that matter.
+- Open the page on a phone, on a normal mobile connection if possible. Check the device split in the account first; for many advertisers most clicks come from phones, and a desktop review misses the problems that matter.
 - Note the conversion the page is meant to produce: call, form, booking, purchase.
 - Get page data if available: conversion rate by device, bounce or engagement rate, and how far people scroll.
 
@@ -36,7 +36,7 @@ Score each item 0 (missing or broken), 1 (partly) or 2 (clear). The total matter
 - No pop-up covers the content on arrival on mobile. The visitor came for the answer the ad promised, not a newsletter box.
 
 **Trust**
-- Real reviews, ratings, client logos, licences or guarantees, each true and current. Fake or borrowed proof breaks consumer law in many countries and platform policies everywhere.
+- Real reviews, ratings, client logos, licences or guarantees, each true and current. Fake or borrowed proof breaks consumer law in many countries and breaks ad platform policies.
 - Business name, contact details and, for sales, returns and privacy pages are easy to find.
 
 **Speed and function**

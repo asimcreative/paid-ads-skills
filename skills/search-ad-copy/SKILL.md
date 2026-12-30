@@ -4,7 +4,7 @@ description: Writes responsive search ads and their assets so each headline and 
 license: MIT
 ---
 
-# Search Ad Copy
+# Responsive Search Ad Copy and Assets
 
 A search ad is read in about a second by someone who just typed a need. It wins the click when it repeats that need, gives one solid reason to choose this business, and says what happens next. Responsive search ads add a twist: the platform mixes headlines and descriptions in combinations you do not control. So every line must make sense alone and next to any other line.
 

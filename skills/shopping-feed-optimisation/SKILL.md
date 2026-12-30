@@ -4,7 +4,7 @@ description: Improves a product feed for shopping ads by fixing disapprovals, wr
 license: MIT
 ---
 
-# Shopping Feed Optimisation
+# Shopping Feed Optimisation for Product Ads
 
 In shopping and catalogue ads there are no keywords to bid on. The platform reads the product feed and decides which searches and viewers each product suits. The feed is the targeting, the ad copy and the product card at once. A clean, specific feed shows the right products to the right searches. A thin or wrong one wastes spend or never serves.
 
