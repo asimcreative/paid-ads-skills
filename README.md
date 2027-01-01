@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/paid-ads-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills help plan and review ad campaigns. They do not promise any result, and ad spend can be lost. Advertising policies, privacy and consent rules and consumer law differ by platform and country and change over time; check the current official pages and ask a qualified advisor where legal questions arise.
 
 ## Install
